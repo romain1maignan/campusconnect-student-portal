@@ -53,9 +53,9 @@ logo.png                Application logo
 
 Do not deploy this prototype publicly without addressing the issues in the security review. Do not use real student or account data in demonstrations.
 
-## Screenshots
+## Application Screenshot
 
-Real application screenshots can be added later under `screenshots/`. Only use demonstration data with no personal information.
+![CampusConnect Student Portal](screenshots/campusconnect-dashboard.png)
 
 ## What this project demonstrates
 
