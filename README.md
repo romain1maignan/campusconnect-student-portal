@@ -51,7 +51,7 @@ logo.png                Application logo
 4. **Important:** The uploaded archive does **not** include an SQL database schema or seed script. You will need the original database definition from the project to run all pages; the repository alone is not a complete turnkey installation.
 5. With the database configured and the local web server running, open `http://localhost/campusconnect/`.
 
-Do not deploy this prototype publicly without addressing the issues in the security review. Do not use real student or account data in demonstrations.
+
 
 ## Application Screenshot
 
@@ -67,7 +67,7 @@ Do not deploy this prototype publicly without addressing the issues in the secur
 
 ## Limitations and security notes
 
-The original source uses inconsistent password handling (including plain-text and MD5 comparisons) and contains SQL queries assembled with user input. These approaches are not secure for production use. The project is supplied for academic review, **not as a deployed service**. See [`SECURITY_REVIEW.md`](SECURITY_REVIEW.md).
+The original source uses inconsistent password handling (including plain-text and MD5 comparisons) and contains SQL queries assembled with user input. These approaches are not secure for production use. The project is supplied for academic review.
 
 ## Author / project context
 
@@ -76,4 +76,4 @@ The original source uses inconsistent password handling (including plain-text an
 Portfolio: https://romain1maignan.github.io/  
 GitHub: https://github.com/romain1maignan
 
-If this was a group assignment, credit contributors and clarify your individual responsibilities before publishing publicly.
+
